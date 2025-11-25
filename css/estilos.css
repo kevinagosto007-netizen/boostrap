@@ -1,0 +1,65 @@
+/* configuración inicial */
+
+/* coloque aca el @font face para llamar la la fuente arimo } */
+@font-face {
+   font-family: Arimo;
+   src: url(../fuente/Arimo-Bold.ttf);
+}
+
+/* Puede utilizar dos colores adicionales aparte del negro blanco y gris 
+ */
+:root {
+   --blanco: #fff;
+   --negro: #000;
+   --gris: #6c757d;
+   --azul: #0d6efd;
+   --indigo: #6610f2;
+   --purple: #6f42c1;
+   --pink: #ee0979;
+   --red: #dc3545;
+   --orange: #ff6a00;
+   --yellow: #ffc107;
+   --green: #198754;
+   --teal: #20c997;
+   --cyan: #0dcaf0;
+}
+
+body {
+   /* Coloque acá la fuente para utilizar en todo el sitio */
+   font-family: url(../fuente/Arimo-Bold.ttf);
+   
+}
+
+/* ******** COLOQUE DEBAJO TODOS LOS ESTILOS PERSONALES ******* */
+
+.hero {
+   background: url("../imagenes/hero.jpg") no-repeat center center/cover;
+   color: white;
+   text-align: center;
+   padding: 120px 20px;
+   position: relative;
+}
+
+/* fondo */
+.color1bg{
+   background-color: var(--teal);
+}
+.color2bg{
+   background-color: var(--orange);
+}
+.color3bg{
+   background-color: var(--red);
+}
+.fondog{
+   background-color: var(--gris);
+}
+
+
+/* texto */
+.color1tex{
+   color: var(--teal);
+}
+.color2tex{
+   color: var(--orange);
+}
+
